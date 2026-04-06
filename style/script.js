@@ -6,13 +6,7 @@ const giftButton = document.getElementById('gift-button');
 
 const letterText = `<strong>Dear Thịnh,</strong>
 <p style="text-indent: 15px; margin-top: 10px;">
-    Chúc bé Thịnh 6/4 nhận được thật nhiều quà và niềm vui!
-</p>
-<p style="text-indent: 15px; margin-top: 10px;">
-    Mong Thịnh luôn đáng yêu và giữ được nụ cười tỏa nắng trên môi.
-</p>
-<p style="text-indent: 15px; margin-top: 10px;">
-    Cố gắng tiến bộ từng ngày trên con đường học tập nha!
+     Chúc " producer" của C10 ngày 6/4 rực rỡ! Mong Nhân luôn giữ mãi sự hài hước, năng động của mình, nhớ là cố gắng học hết sức mình vì nguyện vọng 1 nha. À còn nữa, hạnh phúc bên nhỏ lùn bàn đầu nha!!!
 </p>
 <p class="love" style="text-align: center; font-weight: bold; margin-block: 15px;">Love You Thịnh</p>`;
 
@@ -29,7 +23,7 @@ function spawnWave() {
     const isMobile = window.innerWidth <= 600;
     const rows = isMobile ? 4 : 3;
     const cols = isMobile ? 3 : 4;
-    const totalPhotos = 10;
+    const totalPhotos =7;
 
     let positions = [];
     for (let r = 0; r < rows; r++) {
@@ -41,7 +35,7 @@ function spawnWave() {
 
     for (let i = 0; i < totalPhotos; i++) {
         const img = document.createElement('img');
-        img.src = `./style/img/Anh (${(i % 12) + 1}).jpg`;
+        img.src = `./style/img/Anh (${(i % 6) + 1}).jpg`;
         img.classList.add('random-photo');
 
         const pos = positions[i];
