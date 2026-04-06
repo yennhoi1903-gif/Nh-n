@@ -14,7 +14,7 @@ window.initUniverse = function () {
     const messages = [
         "Gửi cậu..",
         "Mảnh ghép không thể thiếu",
-        "Cảm ơn vì đã là một phần của C10"
+        "Cảm ơn vì đã là 1 phần của C10"
     ];
 
     function getTextPoints(text, count) {
