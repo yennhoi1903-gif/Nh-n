@@ -4,11 +4,11 @@ const textContainer = document.getElementById('text');
 const photoBackground = document.getElementById('photo-background');
 const giftButton = document.getElementById('gift-button');
 
-const letterText = `<strong>Dear Thịnh,</strong>
+const letterText = `<strong>Dear Nhân,</strong>
 <p style="text-indent: 15px; margin-top: 10px;">
      Chúc " producer" của C10 ngày 6/4 rực rỡ! Mong Nhân luôn giữ mãi sự hài hước, năng động của mình, nhớ là cố gắng học hết sức mình vì nguyện vọng 1 nha. À còn nữa, hạnh phúc bên nhỏ lùn bàn đầu nha!!!
 </p>
-<p class="love" style="text-align: center; font-weight: bold; margin-block: 15px;">Love You Thịnh</p>`;
+<p class="love" style="text-align: center; font-weight: bold; margin-block: 15px;">Love You Nhân</p>`;
 
 let typingStarted = false;
 let waveInterval = null;
