@@ -35,7 +35,7 @@ function spawnWave() {
 
     for (let i = 0; i < totalPhotos; i++) {
         const img = document.createElement('img');
-        img.src = `./style/img/Anh (${(i % 6) + 1}).jpg`;
+        img.src = `./style/img/Anh (${(i % 7) + 1}).jpg`;
         img.classList.add('random-photo');
 
         const pos = positions[i];
