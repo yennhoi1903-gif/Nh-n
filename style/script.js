@@ -4,11 +4,11 @@ const textContainer = document.getElementById('text');
 const photoBackground = document.getElementById('photo-background');
 const giftButton = document.getElementById('gift-button');
 
-const letterText = `<strong>Dear Nhân,</strong>
+const letterText = `<strong> Gửi bé My,</strong>
 <p style="text-indent: 15px; margin-top: 10px;">
-     Chúc " producer" của C10 ngày 6/4 rực rỡ! Mong Nhân luôn giữ mãi sự hài hước, năng động của mình, nhớ là cố gắng học hết sức mình vì nguyện vọng 1 nha. À còn nữa, hạnh phúc bên nhỏ lùn bàn đầu nha!!!
+     Đó giờ với nhi 31/10 là hallowen, nhma giờ nó lại thành sinh nhật của ai kia,hiaz. Tủi mới òi, già hơn òi, nhma còn non, Chúc My 18t lun rạng rỡ và iu thưn bản thân mình hơn, mong mọi điều may mắn sẽ đến với My. Để My còn có tiền đề mà giúp nhi nữa:>
 </p>
-<p class="love" style="text-align: center; font-weight: bold; margin-block: 15px;">Love You Nhân</p>`;
+<p class="love" style="text-align: center; font-weight: bold; margin-block: 15px;">Iu nhắm iu nhắm</p>`;
 
 let typingStarted = false;
 let waveInterval = null;
@@ -35,7 +35,7 @@ function spawnWave() {
 
     for (let i = 0; i < totalPhotos; i++) {
         const img = document.createElement('img');
-        img.src = `./style/img/Anh (${(i % 6) + 1}).jpg`;
+        img.src = `./style/img/My (${(i % 8) + 1}).jpg`;
         img.classList.add('random-photo');
 
         const pos = positions[i];

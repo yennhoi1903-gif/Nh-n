@@ -13,8 +13,8 @@ window.initUniverse = function () {
     // --- CÁC CÂU TIN NHẮN ---
     const messages = [
         "Gửi cậu..",
-        "Mảnh ghép không thể thiếu",
-        "Cảm ơn vì đã là 1 phần của C10"
+        "Happy Birthday 18th",
+        "Just like a star~",
     ];
 
     function getTextPoints(text, count) {
